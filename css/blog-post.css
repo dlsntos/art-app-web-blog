@@ -12,7 +12,7 @@ body {
   background-color: #fffff0;
   color: rgb(0, 0, 0);
   overflow-y: scroll;
-  font-family: 'Figtree', sans-serif;
+  font-family: "Figtree", sans-serif;
 }
 
 main {
@@ -22,82 +22,41 @@ main {
   padding: 1rem 6rem;
 }
 
-.about-section {
-  height: auto;
-  max-width: 800px;
-  width: 100%;
-  padding: 0 20px;
-  border-bottom: solid black 3px;
-}
-
-.about-section p{
-  margin-bottom: 1rem;
-}
-.blogs-section {
-  width: 100%;
-  padding: 5px 20px;
-}
-
-.blogs-section h2{  
-  text-align: center;
-  margin-bottom: 30px;
-}
-
-.blog-list {
+.title-container {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  row-gap: 1rem;
+  align-self: flex-start;
+  margin-top: 30px;
+  margin-bottom: 10px;
 }
 
-.blog-card {
+.title-container h2 {
   display: flex;
-  padding: 1rem;
-  background-color: #fbfcf8;
-  box-shadow: rgba(0, 0, 0, 0.2) 2px 2px 8px;
-  border-radius: 5px;
+  font-size: 3rem;
+  align-self: center;
+}
+
+.content-container,
+.title-container {
   max-width: 800px;
 }
 
-.blog-card h3 {
-  font-size: 2em;
+.date {
+  margin: 0;
+  font-size: 1rem;
 }
 
-.blog-card img {
-  width: 50%;
-  object-fit: cover;
+h3 {
+  text-align: left;
+  font-size: 2rem;
+  margin: 20px 0;
 }
 
-.blog-card div {
-  display: flex;
-  flex-direction: column;
-  width: auto;
-  padding: 1rem;
+p {
+  font-size: 1.3rem;
 }
 
-.blog-card button {
-  padding: 0.8rem;
-  margin-top: 20px;
-  width: 100%;
-  background-color: black;
-  color: #fbfcf8;
-  border-radius: 3px;
-  transition: ease;
-  transition-duration: 0.5s;
-  cursor: pointer;
+img {
+  max-width: 800px;
+  margin-bottom: 20px;
 }
-
-.blog-card a {
-  width: 100%;
-}
-
-.blog-card p {
-  font-size: 0.9rem;
-}
-
-.blog-card button:hover {
-    background-color: rgb(41, 41, 41);
-    color: #fbfcf8;
-}
-
-
